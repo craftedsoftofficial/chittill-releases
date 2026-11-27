@@ -4,7 +4,7 @@
 
 ## ⬇️ Download
 
-**[Download ChitTill for Windows](https://github.com/delogreleases/chittill-releases/releases/latest)** (latest version)
+**[Download ChitTill for Windows](https://github.com/craftedsoftofficial/chittill-releases/releases/latest)** (latest version)
 
 Open the latest release and download `ChitTill-Setup-<version>.exe` from **Assets** (about 124 MB). Every new install runs as a **7-day free trial**.
 
